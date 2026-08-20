@@ -1,0 +1,16 @@
+{
+  "name": "hospital-appointment-backend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "server": "node server.js",
+    "mongo-server": "node mongo-server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.2.1",
+    "mongoose": "^8.18.0"
+  }
+}
